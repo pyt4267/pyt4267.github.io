@@ -12,6 +12,7 @@
 
 ## 最近の記事
 
+- [会議録画と文字起こしを同時に残す方法](https://pyt4267.github.io/read/a1795928769/)
 - [マネーフォワード経費精算の承認フロー設定](https://pyt4267.github.io/read/a1795910769/)
 - [公衆Wi-FiでVPNが繋がらないときの切り分け手順](https://pyt4267.github.io/read/wi-fi-vpn/)
 - [屋号に使えない文字と登記時の注意点を解説](https://pyt4267.github.io/read/a1795842369/)
@@ -19,6 +20,5 @@
 - [VPN選び方｜会社員が規定に沿って選ぶ方法](https://pyt4267.github.io/read/telework-vpn-company-policy/)
 - [e-Tax送信エラーの確認順7ステップ｜申告前の切り分け](https://pyt4267.github.io/read/e-tax-send-error-check-order/)
 - [仕事で使うVPNの安全な選び方と確認手順](https://pyt4267.github.io/read/work-vpn-safe-selection/)
-- [バーチャルオフィス 郵便と登記の確認条件](https://pyt4267.github.io/read/virtual-office-mail-registration-conditions/)
 
 アフィリエイト広告を含みます。

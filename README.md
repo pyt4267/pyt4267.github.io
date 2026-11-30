@@ -12,6 +12,7 @@
 
 ## 最近の記事
 
+- [確定申告の書類をクラウド会計で揃える手順](https://pyt4267.github.io/read/a1796015169/)
 - [テレワークのVPNが重いときの速度改善チェック](https://pyt4267.github.io/read/vpn/)
 - [Karigoで法人登記するときの必要書類と注意点](https://pyt4267.github.io/read/karigo/)
 - [カフェ仕事で公衆Wi-Fiを安全に使う手順](https://pyt4267.github.io/read/wi-fi/)
@@ -19,6 +20,5 @@
 - [マネーフォワード経費精算の承認フロー設定](https://pyt4267.github.io/read/a1795910769/)
 - [公衆Wi-FiでVPNが繋がらないときの切り分け手順](https://pyt4267.github.io/read/wi-fi-vpn/)
 - [屋号に使えない文字と登記時の注意点を解説](https://pyt4267.github.io/read/a1795842369/)
-- [VPN選び方｜会社員が規定に沿って選ぶ方法](https://pyt4267.github.io/read/telework-vpn-company-policy/)
 
 アフィリエイト広告を含みます。

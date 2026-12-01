@@ -12,6 +12,7 @@
 
 ## 最近の記事
 
+- [ExpressVPNをルーターに設定して家中で使う手順](https://pyt4267.github.io/read/expressvpn/)
 - [確定申告の書類をクラウド会計で揃える手順](https://pyt4267.github.io/read/a1796015169/)
 - [テレワークのVPNが重いときの速度改善チェック](https://pyt4267.github.io/read/vpn/)
 - [Karigoで法人登記するときの必要書類と注意点](https://pyt4267.github.io/read/karigo/)
@@ -19,6 +20,5 @@
 - [会議録画と文字起こしを同時に残す方法](https://pyt4267.github.io/read/a1795928769/)
 - [マネーフォワード経費精算の承認フロー設定](https://pyt4267.github.io/read/a1795910769/)
 - [公衆Wi-FiでVPNが繋がらないときの切り分け手順](https://pyt4267.github.io/read/wi-fi-vpn/)
-- [屋号に使えない文字と登記時の注意点を解説](https://pyt4267.github.io/read/a1795842369/)
 
 アフィリエイト広告を含みます。

@@ -12,6 +12,7 @@
 
 ## 最近の記事
 
+- [請求書の宛名とインボイス記載の確認ポイント](https://pyt4267.github.io/read/a1796123170/)
 - [在宅勤務で会社のPCを公衆Wi-Fiに繋ぐ前の確認](https://pyt4267.github.io/read/pc-wi-fi/)
 - [ExpressVPNをルーターに設定して家中で使う手順](https://pyt4267.github.io/read/expressvpn/)
 - [確定申告の書類をクラウド会計で揃える手順](https://pyt4267.github.io/read/a1796015169/)
@@ -19,6 +20,5 @@
 - [Karigoで法人登記するときの必要書類と注意点](https://pyt4267.github.io/read/karigo/)
 - [カフェ仕事で公衆Wi-Fiを安全に使う手順](https://pyt4267.github.io/read/wi-fi/)
 - [会議録画と文字起こしを同時に残す方法](https://pyt4267.github.io/read/a1795928769/)
-- [マネーフォワード経費精算の承認フロー設定](https://pyt4267.github.io/read/a1795910769/)
 
 アフィリエイト広告を含みます。
